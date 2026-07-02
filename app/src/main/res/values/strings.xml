@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Personal Task Manager</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to manage your tasks</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">SIGN IN</string>
+    <string name="my_tasks">My Tasks</string>
+    <string name="btn_logout">Logout</string>
+    <string name="no_tasks">No tasks yet!\nTap + to add your first task</string>
+    <string name="add_task">Add New Task</string>
+    <string name="hint_task_title">Task Title *</string>
+    <string name="hint_task_desc">Description (optional)</string>
+    <string name="btn_save">SAVE TASK</string>
+    <string name="task_detail">Task Detail</string>
+    <string name="btn_mark_done">MARK AS DONE</string>
+    <string name="btn_delete">DELETE TASK</string>
+    <string name="priority_high">High</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_low">Low</string>
+</resources>
