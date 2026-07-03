@@ -105,7 +105,7 @@ Three-component setup:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOURUSERNAME/PersonalTaskManager.git
+git clone https://github.com/mriduj/PersonalTaskManager.git
 ```
 
 2. Open in Android Studio:
@@ -174,7 +174,3 @@ Android Development Intern
 Built as part of internship learning — July 2026
 
 ---
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
