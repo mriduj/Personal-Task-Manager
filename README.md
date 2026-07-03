@@ -105,7 +105,7 @@ Three-component setup:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/mriduj/PersonalTaskManager.git
+git clone https://github.com/mriduj/Personal-Task-Manager.git
 ```
 
 2. Open in Android Studio:
